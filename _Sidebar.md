@@ -1,4 +1,4 @@
-> 1 https://www.baidu.com/ "Baidu Search"
+> 1 [example link](http://www.baidu.com/ "With a Title")
 >> A
 
 > 2
